@@ -1,0 +1,6 @@
+*.zip
+__pycache__/
+artifact/
+v2-dark/
+index.pre-seo.html
+home-footer-links.html

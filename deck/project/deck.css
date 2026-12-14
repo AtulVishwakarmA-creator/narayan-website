@@ -1,0 +1,121 @@
+/* Narayan Equipments brand: ivory + ink, plum (letterhead) and orange (tagline) accents.
+   Type scale: 120 / 72 / 44 / 32 / 24. Inter Tight for everything, Bodoni Moda italic for single quote lines. */
+:root{
+  --ivory:#F5F2E9; --sand:#EBE6D8; --ink:#0E0E0D; --char:#1C1C1A;
+  --plum:#7B1F7A; --orange:#F47B2A;
+  --mute:#57554E; --mute-d:#B9B6AC; --line:#D6D0BF; --line-d:#34332F;
+}
+body{font-family:'Inter Tight',Arial,sans-serif;color:var(--ink)}
+section{padding:128px;background:var(--ivory);color:var(--ink);display:flex;flex-direction:column;gap:40px;counter-increment:page;box-sizing:border-box}
+section.has-foot{padding:128px 128px 160px}
+section.dark{background:var(--ink);color:var(--ivory)}
+section.sand{background:var(--sand)}
+section.plum{background:var(--plum);color:var(--ivory)}
+section.lilac{background:#F2E8F1;color:var(--ink)}
+.lilac .eyebrow{color:var(--plum)}
+.lilac .pain{border-top:2px solid #CFB3CE}
+.lilac .pain .txt{color:var(--mute)}
+.lilac .answer{color:var(--plum)}
+
+h1{font-size:120px;font-weight:600;letter-spacing:-5px;line-height:1;margin:0}
+h2{font-size:72px;font-weight:600;letter-spacing:-2.5px;line-height:1.05;margin:0}
+h3{font-size:32px;font-weight:600;letter-spacing:-.5px;line-height:1.15;margin:0}
+p{font-size:24px;line-height:1.45;margin:0}
+.lead{font-size:32px;line-height:1.4;color:var(--mute);width:1180px}
+.dark .lead,.plum .lead{color:var(--mute-d)}
+.plum .lead{color:#EBD6EA}
+.eyebrow{font-size:24px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--plum)}
+.dark .eyebrow{color:var(--orange)}
+.plum .eyebrow{color:#F6C9A9}
+.hl{color:var(--plum);font-style:italic}
+.dark .hl{color:var(--orange)}
+.quote{font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-weight:400;font-size:44px;line-height:1.25;letter-spacing:-.5px}
+.head{display:flex;flex-direction:column;gap:20px}
+
+/* footer band */
+.foot{position:absolute;left:128px;bottom:56px;width:1664px;display:flex;align-items:center;gap:16px}
+.foot img{width:44px;height:44px;object-fit:contain}
+.foot .brand{font-size:24px;font-weight:600}
+.foot .pg{margin-left:auto;font-size:24px;color:var(--mute)}
+.foot .pg::after{content:counter(page) " / 10"}
+.dark .foot .pg,.plum .foot .pg{color:var(--mute-d)}
+
+/* cover */
+.cover-photo{position:absolute;left:1120px;top:0;width:800px;height:1080px;object-fit:cover}
+.cover-shade{position:absolute;left:1120px;top:0;width:800px;height:1080px;background:linear-gradient(90deg,#F5F2E9 0%,rgba(245,242,233,0) 30%)}
+.cover-main{width:1000px;display:flex;flex-direction:column;gap:32px;flex:1}
+.cover-logo{width:120px;height:145px;object-fit:contain}
+.cover-title{font-size:96px;letter-spacing:-4px;line-height:1.02}
+.cover-tag{color:var(--mute);font-size:32px}
+.pill{font-size:24px;padding:12px 24px;border-radius:999px;border:1px solid var(--line);background:var(--sand);color:var(--ink);align-self:flex-start}
+.spacer{flex:1}
+
+/* capability row */
+.caps{display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+.cap{display:flex;flex-direction:column;gap:14px;border-top:3px solid var(--ink);padding-top:24px}
+.cap x-icon{width:44px;height:44px;color:var(--plum)}
+.cap .txt{color:var(--mute)}
+
+/* problem */
+.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.pain{border-top:2px solid rgba(245,242,233,.45);padding-top:24px;display:flex;flex-direction:column;gap:12px}
+.pain .txt{color:#EBD6EA}
+.answer{font-size:44px;font-weight:600;letter-spacing:-1px;line-height:1.2;color:var(--ivory);width:1500px}
+
+/* product grid */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:var(--sand);border-radius:24px;padding:28px 30px;display:flex;flex-direction:column;gap:10px}
+.card .txt{color:var(--mute)}
+.card-photo{border-radius:24px;width:100%;height:100%;object-fit:cover}
+.photo-cell{border-radius:24px;overflow:hidden;position:relative;display:flex}
+
+/* sectors */
+.chips{display:flex;flex-wrap:wrap;gap:16px;width:1600px}
+.chip{font-size:32px;font-weight:500;padding:16px 30px;border-radius:999px;background:var(--ivory);border:1px solid var(--line)}
+.band{display:flex;align-items:center;gap:20px;border-top:1px solid var(--line);padding-top:32px}
+.band x-icon{width:44px;height:44px;color:var(--plum)}
+.band p{font-size:32px}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:28px}
+.step{display:flex;flex-direction:column;gap:14px;border-top:3px solid var(--ink);padding-top:20px}
+.step .num{font-size:72px;font-weight:300;letter-spacing:-3px;line-height:1;color:var(--plum)}
+.step .txt{color:var(--mute)}
+
+/* projects */
+.proj-photo{position:absolute;left:1180px;top:128px;width:612px;height:792px;object-fit:cover;border-radius:28px}
+.proj-main{width:960px;display:flex;flex-direction:column;gap:40px}
+.proj-table{font-size:28px;color:var(--ink);width:960px}
+.proj-note{color:var(--mute)}
+
+/* story */
+.story-top{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:end}
+.chapters{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.chap{background:var(--ivory);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.chap .when{font-size:24px;font-weight:600;color:var(--plum)}
+.chap .txt{color:var(--mute)}
+.chap-last{background:var(--plum);color:var(--ivory)}
+.chap-last .when{color:#F6C9A9}
+.chap-last .txt{color:#EBD6EA}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.why-item{display:flex;gap:22px;align-items:flex-start;border:1px solid var(--line);border-radius:24px;padding:30px}
+.why-item x-icon{width:48px;height:48px;color:var(--plum);flex:none}
+.why-body{display:flex;flex-direction:column;gap:8px}
+.why-body .txt{color:var(--mute)}
+
+/* next step */
+.next-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;flex:1}
+.next-left{display:flex;flex-direction:column;gap:32px}
+.cta{font-size:32px;font-weight:600;background:var(--orange);color:var(--ink);padding:22px 36px;border-radius:999px;align-self:flex-start}
+.contact{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.crow{display:flex;flex-direction:column;gap:4px;padding:18px 0;border-bottom:1px solid var(--line)}
+.crow .k{font-size:24px;color:var(--mute)}
+.next-lead{color:var(--mute);font-size:32px;line-height:1.4;width:820px}
+.crow .v{font-size:32px;font-weight:600}
+.crow .v2{font-size:24px;line-height:1.4}
+
+/* arrival motion: plain rule is the finished look */
+.rise{animation:rise .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0) * 110ms)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}

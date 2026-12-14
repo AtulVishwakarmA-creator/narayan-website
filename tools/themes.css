@@ -1,0 +1,9 @@
+/* ===== design options ===== */
+html[data-theme="steel"]{color-scheme:light;
+--bg:#f2f4f7;--ink:#0d1b2a;--mute:#56657a;--panel:#ffffff;--panel2:#e6eaf0;--line:#d5dbe3;
+--brand:#1f4e79;--acc:#1f4e79;--ivory:#f4f6f9;--black:#0d1b2a;--char:#14263b;--cit:#f47b2a;--r:12px}
+html[data-theme="steel"] :is(h1,h2,h3) em,html[data-theme="steel"] em.s{font-family:inherit;font-style:normal;font-weight:700;color:var(--acc);letter-spacing:inherit}
+html[data-theme="steel"] .cta,html[data-theme="steel"] .eyebrow i{--x:0}
+html[data-theme="saffron"]{color-scheme:light;
+--bg:#ffffff;--ink:#151515;--mute:#5c5a56;--panel:#f7f5f1;--panel2:#f0ece5;--line:#e6e1d8;
+--brand:#c2410c;--acc:#c2410c;--ivory:#fff8f1;--black:#1c1917;--char:#292524;--cit:#7b1f7a;--r:22px}
