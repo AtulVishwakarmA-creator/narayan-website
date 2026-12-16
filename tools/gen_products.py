@@ -48,7 +48,7 @@ for p in PR: make_photo(p)
 def wa_link(name): return f"https://wa.me/{G.WA}?text=" + urllib.parse.quote(f"Hi Narayan Equipments, I'd like a quote for: {name}.")
 def origin(p): return "Made in our Mumbai workshop" if p["fab"] else "Supplied & installed"
 
-def head(title, desc, depth, ld, img):
+def head(title, desc, depth, ld, img, path):
     up = "../" * depth
     return f'''<!DOCTYPE html>
 <html lang="en-IN" data-look="steel">
@@ -60,7 +60,8 @@ def head(title, desc, depth, ld, img):
 <meta name="description" content="{html.escape(desc)}">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta property="og:type" content="website"><meta property="og:locale" content="en_IN"><meta property="og:site_name" content="Narayan Equipments">
-<meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:image" content="{up}img/{img}">
+<meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:image" content="{G.abs_url("/img/" + img)}"><meta property="og:url" content="{G.abs_url(path)}">
+<link rel="canonical" href="{G.abs_url(path)}">
 <meta name="theme-color" content="#f2f4f7">
 <link rel="icon" type="image/png" href="{up}img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -110,10 +111,10 @@ def catalogue():
         for c, n, d in CATS)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "name": "Commercial kitchen equipment catalogue", "description": "Commercial kitchen equipment from Narayan Equipments, Mumbai."},
-        {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["name"], "url": f'{p["slug"]}/'} for i, p in enumerate(PR)]},
-        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "/products/"}]}]}
+        {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": p["name"], "url": G.abs_url(f'/products/{p["slug"]}/')} for i, p in enumerate(PR)]},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": G.abs_url("/")}, {"@type": "ListItem", "position": 2, "name": "Products", "item": G.abs_url("/products/")}]}]}
     out = head("Commercial Kitchen Equipment Catalogue | Narayan Equipments, Mumbai",
-               f"Browse {len(PR)} commercial kitchen products: burner ranges, bain-maries, chapati puffers, work tables, sinks, trolleys, pizza ovens, fryers, bakery ovens, refrigerators, freezers and more. Mumbai, delivered across India.", 1, ld, "products/four-burner-range.jpg")
+               f"Browse {len(PR)} commercial kitchen products: burner ranges, bain-maries, chapati puffers, work tables, sinks, trolleys, pizza ovens, fryers, bakery ovens, refrigerators, freezers and more. Mumbai, delivered across India.", 1, ld, "products/four-burner-range.jpg", "/products/")
     out += f'''<main><div class="wrap hero">
 <ol class="crumbs"><li><a href="../">Home</a></li><li aria-current="page">Products</li></ol>
 <div class="hgrid"><div><span class="eyebrow"><i></i>Product catalogue</span><h1>Commercial kitchen <em class="s">equipment</em></h1></div>
@@ -166,12 +167,12 @@ def product(p):
          "brand": {"@type": "Brand", "name": "Narayan Equipments"},
          **({"manufacturer": {"@type": "Organization", "name": G.NAME}} if p["fab"] else {}),
          **({"additionalProperty": props} if props else {})},
-        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "/"},
-            {"@type": "ListItem", "position": 2, "name": "Products", "item": "/products/"},
-            {"@type": "ListItem", "position": 3, "name": p["name"], "item": f'/products/{p["slug"]}/'}]}]}
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": G.abs_url("/")},
+            {"@type": "ListItem", "position": 2, "name": "Products", "item": G.abs_url("/products/")},
+            {"@type": "ListItem", "position": 3, "name": p["name"], "item": G.abs_url(f'/products/{p["slug"]}/')}]}]}
     rel = [q for q in PR if q["cat"] == p["cat"] and q is not p][:4]
     cls = "pimg w" if p["photo"] else "pimg"
-    out = head(title, desc, 2, ld, p["src"])
+    out = head(title, desc, 2, ld, p["src"], f"/products/{p['slug']}/")
     out += f'''<main><div class="wrap hero">
 <ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../">Products</a></li><li><a href="../#{p["cat"]}">{CN[p["cat"]]}</a></li><li aria-current="page">{html.escape(p["name"])}</li></ol>
 <div class="pd">
@@ -205,5 +206,21 @@ for slug, items in FEATURE.items():
     assert marker in s, slug
     s = s.replace(marker, block + marker, 1)
     open(f, "w").write(s)
+
+# ---------- sitemap.xml ----------
+import datetime
+pages = []
+for root, dirs, files in os.walk(SITE):
+    if "index.html" in files:
+        rel = os.path.relpath(root, SITE).replace(os.sep, "/")
+        pages.append("/" if rel == "." else "/" + rel + "/")
+pages.sort(key=lambda u: (u != "/", u.count("/"), u))
+today = datetime.date.today().isoformat()
+def pri(u): return "1.0" if u == "/" else "0.9" if u == "/products/" else "0.6" if u.startswith("/products/") else "0.8"
+xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+xml += [f"  <url><loc>{G.abs_url(u)}</loc><lastmod>{today}</lastmod><priority>{pri(u)}</priority></url>" for u in pages]
+xml.append("</urlset>")
+open(os.path.join(SITE, "sitemap.xml"), "w").write("\n".join(xml) + "\n")
+print(len(pages), "pages in sitemap.xml")
 
 print(len(PR), "products,", sum(1 for p in PR if p["photo"]), "with catalogue photos")

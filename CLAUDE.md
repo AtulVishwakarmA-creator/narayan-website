@@ -9,7 +9,7 @@ Brief for any agent working in this repository. Read it fully before changing an
 - **GSTIN:** 27BWDPR1886H1Z3
 - **Contacts:** Rahul Rane +91 83560 73584 (main number, WhatsApp, all Call buttons) · Chandru +91 79000 33892 · also +91 89767 62323
 - **Email:** narayanequipments135@gmail.com · **Instagram:** instagram.com/narayanequipments2323_
-- **Domain:** not bought yet (PDF mentions narayansequipments.in — unconfirmed).
+- **Domain:** https://narayanequipments.com (bought at Spaceship; main address without www). Hosting: Netlify, publishing `site/` from main.
 
 ## Rules from the owner
 - Cold outreach is **email only**. Never include the recipient's company name in the deck or emails.
@@ -52,8 +52,10 @@ linkedin/        LinkedIn kit: setup guide + banner, logo, cover images.
 
 ## SEO / AEO / GEO
 - Every page has a title, meta description, JSON-LD (LocalBusiness, FAQPage, Product, Breadcrumb…).
-- **When the domain is bought:** run with `DOMAIN=https://example.in` set (gen_pages supports it) and add
-  canonical tags, `sitemap.xml`, absolute og:image URLs and full URLs in llms.txt + robots.txt Sitemap line.
+- Domain is built in: gen_pages.py defaults DOMAIN to https://narayanequipments.com, so every generated page gets a
+  canonical tag, og:url and absolute og:image, and gen_products.py rewrites site/sitemap.xml from every index.html
+  under site/ (new guides are picked up automatically on rebuild). New hand-written pages (homepage, guides) need
+  their own canonical/og:url with the full https://narayanequipments.com/... address. Rebuild after adding pages.
 - Blog/guide posts help ranking: answer one real buyer question each, link to relevant products,
   mention Mumbai/Pan India naturally, no keyword stuffing.
 

@@ -59,7 +59,7 @@ Planning a new kitchen or an upgrade? I'm happy to visit your site and share a l
 Commercial Kitchen Design · Stainless Steel Fabrication · Kitchen Equipment · Hospitality Projects · Project Execution · Installation & Commissioning · Exhaust & Ventilation Systems · Gas Pipeline Installation · Annual Maintenance Contracts · B2B Sales
 
 **Contact info**
-- Website: [your website address, once live]
+- Website: narayanequipments.com
 - Email: narayanequipments135@gmail.com
 - Phone: +91 83560 73584 (Work)
 
@@ -75,7 +75,7 @@ Create it from Rahul's profile: **For Business (grid icon) → Create a Company 
 |---|---|
 | Name | Narayan Equipments |
 | LinkedIn public URL | linkedin.com/company/narayan-equipments |
-| Website | [your website address, once live] |
+| Website | narayanequipments.com |
 | Industry | Industrial Machinery Manufacturing (or the closest match LinkedIn offers) |
 | Organisation size | [2–10 / 11–50 employees] |
 | Organisation type | [Sole proprietorship / Partnership / Privately held – as registered] |
@@ -113,7 +113,7 @@ Commercial Kitchen Equipment · Kitchen Design · Stainless Steel Fabrication ·
 **Location:** 2/9 Amar Bahadur Singh Compound, JVLR Road, Jogeshwari East, Mumbai, Maharashtra 400060 (mark as primary)
 **Phone:** +91 83560 73584
 **Year founded:** [Year]
-**Custom button:** Contact us → [your website address]
+**Custom button:** Contact us → narayanequipments.com
 
 ---
 

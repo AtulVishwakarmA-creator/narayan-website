@@ -3,7 +3,7 @@
 import json, os, re, html, sys, urllib.parse
 
 SITE = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site"))
-DOMAIN = os.environ.get("DOMAIN", "").rstrip("/")  # e.g. https://www.narayanequipments.com
+DOMAIN = os.environ.get("DOMAIN", "https://narayanequipments.com").rstrip("/")  # e.g. https://www.narayanequipments.com
 
 NAME = "Narayan Equipment & Design Zone"
 PHONE = "+91 83560 73584"
