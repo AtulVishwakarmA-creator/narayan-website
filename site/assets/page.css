@@ -182,3 +182,15 @@ html[data-look="saffron"] .nav .burger{color:#fff}
 
 html[data-look] .cta{background:var(--black)}
 html[data-look] .side .call{background:var(--brand)}
+/* guide articles */
+.art{max-width:760px;margin:clamp(32px,5vw,56px) auto 0}
+.art h2{font-size:clamp(26px,3vw,36px);margin:44px 0 14px}
+.art h3{font-size:20px;margin:24px 0 8px;letter-spacing:-.02em}
+.art p,.art li{font-size:18px;line-height:1.7}
+.art ul,.art ol{padding-left:22px}.art li{margin:6px 0}
+.art a{color:var(--acc)}
+.art .meta{color:var(--mute);font-size:15px}
+.glist{display:grid;gap:14px;list-style:none;margin:24px 0 0;padding:0;max-width:880px}
+.glist a{display:block;padding:20px 22px;border:1px solid var(--line);border-radius:20px;background:var(--panel);text-decoration:none}
+.glist a:hover{border-color:var(--acc)}
+.glist b{display:block;font-size:20px;letter-spacing:-.02em}.glist span{color:var(--mute);font-size:16px}

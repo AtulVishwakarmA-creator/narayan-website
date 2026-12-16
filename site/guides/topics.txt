@@ -1,0 +1,2 @@
+# One line per published guide: slug | topic
+cloud-kitchen-equipment-checklist | Equipment checklist for opening a cloud kitchen

@@ -322,6 +322,8 @@ def footer_links(prefix):
     out = []
     for g, h in cols.items():
         items = "".join(f'<li><a href="{prefix}{p["slug"]}/">{p["short"]}</a></li>' for p in P if p["group"] == g)
+        if g == "product":
+            items += f'<li><a href="{prefix}guides/">Guides</a></li>'
         if g == "place":
             items = '<li><a href="' + prefix + '#india">Pan India</a></li>'
         out.append(f'<div><h4>{h}</h4><ul>{items}</ul></div>')
