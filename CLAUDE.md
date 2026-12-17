@@ -9,7 +9,11 @@ Brief for any agent working in this repository. Read it fully before changing an
 - **GSTIN:** 27BWDPR1886H1Z3
 - **Contacts:** Rahul Rane +91 83560 73584 (main number, WhatsApp, all Call buttons) · Chandru +91 79000 33892 · also +91 89767 62323
 - **Email:** narayanequipments135@gmail.com · **Instagram:** instagram.com/narayanequipments2323_
-- **Domain:** https://narayanequipments.com (bought at Spaceship; main address without www). Hosting: Netlify, publishing `site/` from main.
+- **Domain:** https://narayanequipments.com (bought at Spaceship; main address without www).
+- **Hosting:** WordPress on narayanequipments.com runs the custom theme "Narayan Equipments". It downloads this
+  repository's `site/` folder from GitHub (repo must stay **public**) every hour and serves it as-is. So anything
+  pushed to `main` goes live within an hour. An admin can force it at https://narayanequipments.com/?narayan_sync=1
+  (also a "Refresh now" button on the WordPress Dashboard). WordPress posts/pages are NOT used for the website.
 
 ## Rules from the owner
 - Cold outreach is **email only**. Never include the recipient's company name in the deck or emails.
@@ -20,7 +24,7 @@ Brief for any agent working in this repository. Read it fully before changing an
 
 ## Repository layout
 ```
-site/            The live website (Netlify publishes this folder). 89 pages.
+site/            The live website (WordPress theme serves this folder from GitHub). 89 pages.
   index.html     Homepage — HAND-EDITED, not generated. Inline CSS/JS.
   assets/page.css  Shared stylesheet for every other page.
   products/…     GENERATED catalogue + 75 product pages.
@@ -61,4 +65,4 @@ linkedin/        LinkedIn kit: setup guide + banner, logo, cover images.
 
 ## Before you finish
 - Rebuild, then check pages at 390px and 1440px wide: no sideways scroll, no console errors.
-- The site uses relative links ending in `/` (works on Netlify).
+- The site uses relative links ending in `/` (the WordPress theme serves them).
