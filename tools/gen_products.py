@@ -145,7 +145,7 @@ def product(p):
     kw = f' ({p["kw"]})' if p["kw"] else ""
     title = f'{p["name"]}{" Manufacturer" if p["fab"] else ""} in Mumbai | Narayan Equipments'
     desc = f'{p["name"]}{kw}: {p["short"]} {"Made in stainless steel in our Mumbai workshop" if p["fab"] else "Supplied and installed by Narayan Equipments, Mumbai"}, delivered across India. Get a quote on WhatsApp.'
-    about = ("Fabricated in stainless steel in our own workshop in Jogeshwari East, Mumbai. Standard sizes are listed below; we can also build it to the size of your kitchen."
+    about = ("Fabricated in stainless steel in our own workshop in Saki Naka, Andheri East, Mumbai. Standard sizes are listed below; we can also build it to the size of your kitchen."
              if p["fab"] else
              "Supplied, installed and serviced by Narayan Equipments as part of your kitchen. We help you choose the right model and confirm specifications with your quote.")
     rows = list(p["specs"])

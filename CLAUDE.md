@@ -6,7 +6,7 @@ Brief for any agent working in this repository. Read it fully before changing an
 - **Name:** Narayan Equipments (letterhead: "Narayan Equipment & Design Zone")
 - **What:** commercial kitchen equipment manufacturer, Mumbai. Design, stainless-steel fabrication, supply, installation and service for hotels, restaurants, hospitals, colleges/hostels, canteens, cloud kitchens and airports. Serves **Pan India**.
 - **Address:** 2/9 Amar Bahadur Singh Compound, JVLR Road, Jogeshwari East, Mumbai 400060 (the PDF catalogue says "Caves Road, Pratap Nagar" — unconfirmed, do not change without the owner).
-- **Factory:** Barnad Market, A.G. Link Road, near RR Steel, Saki Naka, Andheri East, Mumbai 400072 (from the owner, Dec 2026).
+- **Factory / workshop:** Barnad Market, A.G. Link Road, near RR Steel, Saki Naka, Andheri East, Mumbai 400072 (from the owner, Dec 2026). Owner: "office in Jogeshwari East, workshop in Sakinaka".
 - **GSTIN:** 27BWDPR1886H1Z3
 - **Contacts:** Rahul Rane +91 83560 73584 (main number, WhatsApp, all Call buttons) · Chandru +91 79000 33892 · also +91 89767 62323
 - **Email:** narayanequipments135@gmail.com · **Instagram:** instagram.com/narayanequipments2323_

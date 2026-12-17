@@ -23,7 +23,7 @@ Images in this folder:
 **About**
 I started Narayan Equipments with no capital and no connections, only years of experience as an employee in the kitchen equipment trade and the belief that I could build something of my own.
 
-Today we design, manufacture, install and service complete commercial kitchens in stainless steel from our workshop in Jogeshwari East, Mumbai, for clients across India.
+Today we design, manufacture, install and service complete commercial kitchens in stainless steel from our workshop in Saki Naka, Andheri East, Mumbai, for clients across India.
 
 What we do:
 • Kitchen layout and design, planned around your menu, staff flow and utility points
@@ -89,7 +89,7 @@ Create it from Rahul's profile: **For Business (grid icon) → Create a Company 
 **Overview / About** (max 2,000 characters)
 Narayan Equipments designs, manufactures, supplies, installs and services commercial kitchen equipment in stainless steel.
 
-From our workshop in Jogeshwari East, Mumbai, we build complete kitchens for every kind of business: hotels and resorts, restaurants and cafés, cloud kitchens, hospitals, colleges and hostels, corporate cafeterias, industrial canteens, caterers, temples and community kitchens, bakeries, and airport food courts, anywhere in India.
+From our workshop in Saki Naka, Andheri East, Mumbai, we build complete kitchens for every kind of business: hotels and resorts, restaurants and cafés, cloud kitchens, hospitals, colleges and hostels, corporate cafeterias, industrial canteens, caterers, temples and community kitchens, bakeries, and airport food courts, anywhere in India.
 
 One team handles the whole job:
 1. Site visit and measurement
@@ -123,7 +123,7 @@ Commercial Kitchen Equipment · Kitchen Design · Stainless Steel Fabrication ·
 **Post 1 – Introduction** (attach the deck PDF as a document post, or 3–4 real photos)
 Hello LinkedIn 👋
 
-Narayan Equipments designs, manufactures, installs and services commercial kitchens in stainless steel, from our workshop in Jogeshwari East, Mumbai, to sites across India.
+Narayan Equipments designs, manufactures, installs and services commercial kitchens in stainless steel, from our workshop in Saki Naka, Andheri East, Mumbai, to sites across India.
 
 One team, from layout to after-sales service:
 ✔ Kitchen design
