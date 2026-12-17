@@ -111,7 +111,7 @@ Transforming kitchens, inspiring creations.
 Commercial Kitchen Equipment · Kitchen Design · Stainless Steel Fabrication · Hotel Kitchens · Restaurant Kitchens · Hospital Kitchens · Canteen Kitchens · Cloud Kitchens · Exhaust Hoods · Gas Pipelines · Refrigeration · Bakery Equipment · Installation · AMC & Maintenance
 
 **Location:** 2/9 Amar Bahadur Singh Compound, JVLR Road, Jogeshwari East, Mumbai, Maharashtra 400060 (office, mark as primary)
-**Second location:** Barnad Market, A.G. Link Road, near RR Steel, Saki Naka, Andheri East, Mumbai, Maharashtra (factory)
+**Second location:** Barnad Market, A.G. Link Road, near RR Steel, Saki Naka, Andheri East, Mumbai, Maharashtra 400072 (factory)
 **Phone:** +91 83560 73584
 **Year founded:** [Year]
 **Custom button:** Contact us → narayanequipments.com

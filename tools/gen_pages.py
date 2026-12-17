@@ -10,7 +10,7 @@ PHONE = "+91 83560 73584"
 TEL = "+918356073584"
 WA = "918356073584"
 ADDR = "2/9 Amar Bahadur Singh Compound, JVLR Road, Jogeshwari East, Mumbai 400060"
-FACTORY = "Barnad Market, A.G. Link Road, near RR Steel, Saki Naka, Andheri East, Mumbai"
+FACTORY = "Barnad Market, A.G. Link Road, near RR Steel, Saki Naka, Andheri East, Mumbai 400072"
 
 STEPS = [("Site visit", "We measure the space and understand your menu, meals per day and budget."),
          ("Layout & quote", "A kitchen layout with an itemised equipment list and price."),
@@ -305,7 +305,7 @@ page(slug="kitchen-equipment-thane-navi-mumbai", group="place", short="Thane & N
        ("Fast service","Our team can reach you quickly for maintenance and repairs."),
        ("One team","Design, fabrication, installation and service from one team.")],
  faqs=[("Do you supply kitchen equipment in Thane and Navi Mumbai?","Yes. We design, manufacture, install and service commercial kitchen equipment across Thane, Navi Mumbai and the wider Mumbai region."),
-       ("Where are your office and factory?","Our office is at 2/9 Amar Bahadur Singh Compound, JVLR Road, Jogeshwari East, Mumbai 400060, and our factory is at Barnad Market, A.G. Link Road, near RR Steel, Saki Naka, Andheri East, Mumbai."),
+       ("Where are your office and factory?","Our office is at 2/9 Amar Bahadur Singh Compound, JVLR Road, Jogeshwari East, Mumbai 400060, and our factory is at Barnad Market, A.G. Link Road, near RR Steel, Saki Naka, Andheri East, Mumbai 400072."),
        ("How do I book a site visit?","Call or WhatsApp +91 83560 73584.")],
  related=["kitchen-equipment-pune","cloud-kitchen-equipment","restaurant-kitchen-equipment","stainless-steel-kitchen-equipment"],
  wa="Hi Narayan Equipments, I need kitchen equipment in Thane / Navi Mumbai.")
