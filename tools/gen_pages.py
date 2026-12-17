@@ -10,6 +10,7 @@ PHONE = "+91 83560 73584"
 TEL = "+918356073584"
 WA = "918356073584"
 ADDR = "2/9 Amar Bahadur Singh Compound, JVLR Road, Jogeshwari East, Mumbai 400060"
+FACTORY = "Barnad Market, A.G. Link Road, near RR Steel, Saki Naka, Andheri East, Mumbai"
 
 STEPS = [("Site visit", "We measure the space and understand your menu, meals per day and budget."),
          ("Layout & quote", "A kitchen layout with an itemised equipment list and price."),
@@ -304,7 +305,7 @@ page(slug="kitchen-equipment-thane-navi-mumbai", group="place", short="Thane & N
        ("Fast service","Our team can reach you quickly for maintenance and repairs."),
        ("One team","Design, fabrication, installation and service from one team.")],
  faqs=[("Do you supply kitchen equipment in Thane and Navi Mumbai?","Yes. We design, manufacture, install and service commercial kitchen equipment across Thane, Navi Mumbai and the wider Mumbai region."),
-       ("Where is your workshop?","At 2/9 Amar Bahadur Singh Compound, JVLR Road, Jogeshwari East, Mumbai 400060."),
+       ("Where are your office and factory?","Our office is at 2/9 Amar Bahadur Singh Compound, JVLR Road, Jogeshwari East, Mumbai 400060, and our factory is at Barnad Market, A.G. Link Road, near RR Steel, Saki Naka, Andheri East, Mumbai."),
        ("How do I book a site visit?","Call or WhatsApp +91 83560 73584.")],
  related=["kitchen-equipment-pune","cloud-kitchen-equipment","restaurant-kitchen-equipment","stainless-steel-kitchen-equipment"],
  wa="Hi Narayan Equipments, I need kitchen equipment in Thane / Navi Mumbai.")
@@ -419,11 +420,11 @@ def render(p):
 <div class="wrap"><div class="cta" id="quote">
 <div><h2>Get a free site visit and quote</h2><p>Tell us about your kitchen. We'll visit, draw a layout and send an itemised quote.</p>
 <div class="ctas"><a class="btn wa" href="{wa}" target="_blank" rel="noopener">{WA_SVG}WhatsApp us</a><a class="btn ghost" href="mailto:narayanequipments135@gmail.com?subject={urllib.parse.quote("Enquiry: " + p["short"])}">Email us</a></div></div>
-<ul><li><small>Contact person</small><a href="tel:+918356073584">Rahul Rane · +91 83560 73584</a></li><li><small>Contact person</small><a href="tel:+917900033892">Chandru · +91 79000 33892</a></li><li><small>Also call</small><a href="tel:+918976762323">+91 89767 62323</a></li><li><small>Workshop &amp; office</small>{ADDR}</li></ul>
+<ul><li><small>Contact person</small><a href="tel:+918356073584">Rahul Rane · +91 83560 73584</a></li><li><small>Contact person</small><a href="tel:+917900033892">Chandru · +91 79000 33892</a></li><li><small>Also call</small><a href="tel:+918976762323">+91 89767 62323</a></li><li><small>Office</small>{ADDR}</li><li><small>Factory</small>{FACTORY}</li></ul>
 </div></div>
 </main>
 <footer><div class="wrap fg">
-<div><b style="color:var(--ink)">{html.escape(NAME)}</b><p>Commercial kitchen equipment manufacturer in Mumbai, serving all of India.</p><p><a href="../products/">Full product catalogue</a></p><p>{ADDR}<br>GSTIN 27BWDPR1886H1Z3</p></div>
+<div><b style="color:var(--ink)">{html.escape(NAME)}</b><p>Commercial kitchen equipment manufacturer in Mumbai, serving all of India.</p><p><a href="../products/">Full product catalogue</a></p><p>Office: {ADDR}<br>Factory: {FACTORY}<br>GSTIN 27BWDPR1886H1Z3</p></div>
 {footer_links("../")}
 </div></footer>
 <div class="side" aria-label="Quick contact"><a class="wa" href="{wa}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">{WA_SVG}</a><a class="call" href="tel:{TEL}" aria-label="Call Narayan Equipments">{CALL_SVG}</a></div>

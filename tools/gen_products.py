@@ -81,11 +81,11 @@ def tail(depth, wa):
     return f'''<div class="wrap"><div class="cta" id="quote">
 <div><h2>Get a free site visit and quote</h2><p>Send us the products and sizes you need, or ask us to visit and plan the whole kitchen.</p>
 <div class="ctas"><a class="btn wa" href="{wa}" target="_blank" rel="noopener">{G.WA_SVG}WhatsApp us</a><a class="btn ghost" href="mailto:narayanequipments135@gmail.com">Email us</a></div></div>
-<ul><li><small>Contact person</small><a href="tel:+918356073584">Rahul Rane · +91 83560 73584</a></li><li><small>Contact person</small><a href="tel:+917900033892">Chandru · +91 79000 33892</a></li><li><small>Also call</small><a href="tel:+918976762323">+91 89767 62323</a></li><li><small>Workshop &amp; office</small>{G.ADDR}</li></ul>
+<ul><li><small>Contact person</small><a href="tel:+918356073584">Rahul Rane · +91 83560 73584</a></li><li><small>Contact person</small><a href="tel:+917900033892">Chandru · +91 79000 33892</a></li><li><small>Also call</small><a href="tel:+918976762323">+91 89767 62323</a></li><li><small>Office</small>{G.ADDR}</li><li><small>Factory</small>{G.FACTORY}</li></ul>
 </div></div>
 </main>
 <footer><div class="wrap fg">
-<div><b style="color:var(--ink)">{html.escape(G.NAME)}</b><p>Commercial kitchen equipment manufacturer in Mumbai, serving all of India.</p><p><a href="{up}products/">Full product catalogue</a></p><p>{G.ADDR}<br>GSTIN 27BWDPR1886H1Z3</p></div>
+<div><b style="color:var(--ink)">{html.escape(G.NAME)}</b><p>Commercial kitchen equipment manufacturer in Mumbai, serving all of India.</p><p><a href="{up}products/">Full product catalogue</a></p><p>Office: {G.ADDR}<br>Factory: {G.FACTORY}<br>GSTIN 27BWDPR1886H1Z3</p></div>
 {G.footer_links(up)}
 </div></footer>
 <div class="side" aria-label="Quick contact"><a class="wa" href="{wa}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">{G.WA_SVG}</a><a class="call" href="tel:{G.TEL}" aria-label="Call Narayan Equipments">{G.CALL_SVG}</a></div>
